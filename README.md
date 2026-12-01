@@ -8,9 +8,9 @@ Diretório independente de cartões e planos de desconto de saúde em Portugal.
 - `templates/`: páginas (Jinja2). `static/`: CSS e JavaScript.
 - `python3 build.py` gera o site estático em `dist/`.
 
-## Publicação (Cloudflare Pages)
-- Build command: `pip install -r requirements.txt && python3 build.py`
-- Output directory: `dist`
+## Publicação (Cloudflare Workers)
+O site é servido por um Worker com ficheiros estáticos (`wrangler.jsonc` → pasta `dist/`).
+A pasta `dist/` está no repositório: **depois de alterar dados ou templates, corra `python3 build.py` e faça commit de `dist/`**. Cada push para `main` publica automaticamente.
 
 ## Destaques pagos
 Pôr `"destaque": true` num cartão faz com que apareça primeiro, com selo "Destaque", em todas as listas.

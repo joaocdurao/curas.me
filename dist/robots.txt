@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://curas.me/sitemap.xml
