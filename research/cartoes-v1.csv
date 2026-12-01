@@ -1,0 +1,46 @@
+nome;empresa;setor;preco;rede;especialidades;url;estado
+Medicare Platinium Mais Vida;MED&CR (Medicare);Cartão de saúde;desde 44,90€ (2 pessoas) / 598,80€ ano segundo DECO;Rede própria Medicare;consultas MGF e especialidade, dentária, ótica, farmácia, exames, análises, fisioterapia, ortopedia, aparelhos auditivos, teleconsulta, médico ao domicílio, psicologia, nutrição;https://www.medicare.pt/planos/platinium-mais-vida;confirmado
+Medicare Plano Empresas;MED&CR (Medicare);Cartão de saúde (empresas);sob consulta;Rede própria Medicare;idem;https://www.medicare.pt/planos/empresas;confirmado
+Cartão Saúde AMI;Fundação AMI;Associação / ONG;264€/ano (até 5 pessoas + 1 animal);Rede de Assistência Médica AMI (inclui CUF, Lusíadas);consultas MGF/especialidade 25€, pediatria 35€, urgência 40€, dentária (Tabela Gold), ótica até 20%, farmácia até 15%, terapias alternativas até 30%, domicílio 10€, enfermagem 10€, check-up anual 50€, internamento até 7.500€, animais;https://ami.org.pt;confirmado (regulamento 2024)
+Smile.up Total Saúde;Smile.up;Cartão de saúde;118,80€/ano;a verificar (CUF, Lusíadas);MGF, psicologia, pediatria, teleconsulta, domicílio;;verificar URL
+Plano de Saúde CTT;CTT;Correios;71-82,80€/ano 1ª pessoa, +54€ por pessoa;Future Healthcare (CUF, Lusíadas, Trofa);MGF, especialidades, psicologia, pediatria, higiene oral, raio-X, ECG, teleconsulta, domicílio;;verificar URL
+CTT Plano Dental Familiar;CTT;Correios (dentário);136,80€/ano (5 pessoas);Future Healthcare;dentária;;verificar URL
+Saúde Prime Saúde Ideal;Saúde Prime;Cartão de saúde;184,50€/ano;Future Healthcare;MGF, psicologia, pediatria, teleconsulta, domicílio;https://saudeprime.pt;verificar URL
+Saúde Prime Base;Saúde Prime;Cartão de saúde;135€/ano;Future Healthcare;MGF, psicologia, pediatria, teleconsulta, domicílio;https://saudeprime.pt;verificar URL
+Saúde Prime Plano Saúde Oral;Saúde Prime;Plano dentário;99€/ano (171€ casal);Future Healthcare;dentária;https://saudeprime.pt;verificar URL
+Portinsurance Health Care Prestige;Portinsurance;Cartão de saúde;132€/ano;a verificar;MGF, psicologia, pediatria, teleconsulta, domicílio;;verificar URL
+Portinsurance Health Care Gold;Portinsurance;Cartão de saúde;102€/ano;a verificar;idem;;verificar URL
+Portinsurance Dental Vip;Portinsurance;Plano dentário;72€/ano (144€ casal);a verificar;dentária;;verificar URL
+Healthcare Assistance Global S Card;HealthCare Assistance;Cartão de saúde;358,80€/ano;a verificar;MGF, psicologia, pediatria, teleconsulta, domicílio;;verificar URL
+Healthcare Assistance Global Card;HealthCare Assistance;Cartão de saúde;210€/ano;a verificar;idem;;verificar URL
+Agilcare Plano de Saúde + Dental;Agilcare;Cartão de saúde;14,99€/mês (mín. 2 pessoas, +1 oferta);Rede própria (5.500 clínicas e hospitais);especialidades desde 35€, MGF desde 20€, dentária até 50%, exames e análises até 30%, medicina estética 25%, dermatologia online 30%, psicologia, domicílio desde 15€, ótica até 50%, farmácia até 12%, urgências 20%;https://www.agilcare.pt/plano-saude/;confirmado (nov 2026)
+Plano Montepio Saúde;Montepio Associação Mutualista;Mutualidade;grátis para associados;AdvanceCare (Rede de Saúde Montepio: CUF, Misericórdias, HPA, Germano de Sousa);médico ao domicílio 15€, enfermagem 10€, fisioterapia domicílio 15€, médico online 18€, transporte urgente grátis, consultas e exames com desconto;https://www.montepio.org/saude/plano-montepio-saude/;confirmado (jul 2026)
+Plano +CUF;CUF;Grupo hospitalar;7,50€/mês (6,25€ com débito direto);Rede CUF (44 unidades);2 consultas de especialidade incluídas, teleconsulta, higiene oral incluída, ótica Optivisão 10-20%, parto -15%, transporte, cuidados ao domicílio;https://www.cuf.pt/plano-mais-cuf;confirmado (2026)
+Plano +CUF Global;CUF;Grupo hospitalar;16€/mês (2ª pessoa 15€, 3ª 14€, 4ª+ 13€);Rede CUF;idem;https://www.cuf.pt/plano-mais-cuf;confirmado (2026)
+Luz On Prime;Luz Saúde;Grupo hospitalar;300€/ano;Rede Hospital da Luz (30 unidades);especialidades, MGF, higiene oral, raio-X, ECG;https://www.hospitaldaluz.pt;verificar URL
+Lusíadas Plan;Lusíadas Saúde;Grupo hospitalar;132€/ano;Rede Lusíadas (16 + 32 clínicas dentárias);especialidades, MGF, higiene oral, raio-X, ECG;;verificar URL
+Trofa Saúde+ Universal;Trofa Saúde;Grupo hospitalar;100€/ano;Rede Trofa Saúde (24 unidades);especialidades, MGF, higiene oral, raio-X, ECG;;verificar URL
+Trofa Saúde+ Plus;Trofa Saúde;Grupo hospitalar;130€/ano;Rede Trofa Saúde;idem;;verificar URL
+Trofa Saúde+ Premium;Trofa Saúde;Grupo hospitalar;150€/ano;Rede Trofa Saúde;idem;;verificar URL
+MEO Care Saúde;MEO;Telecomunicações;6,99€/mês individual, 12,99€/mês família (até 5);Multicare;consultas, exames, dentária, terapias não convencionais, ótica, bem-estar, teleconsulta, domicílio, entrega de medicamentos;https://www.meo.pt/care;confirmado (2026)
+Plano de Saúde Vodafone;Vodafone;Telecomunicações;5,90€/mês (+4,50€ por pessoa) – dados 2021;Future Healthcare;dentária, consultas 25€, domicílio, teleconsulta, ótica, medicinas alternativas, entrega medicamentos;https://www.vodafone.pt/plano-de-saude-vodafone.html;verificar se ativo
+Plano EDP Saúde;EDP;Energia;a verificar (4,90€/mês em 2018);a verificar;consultas, dentária, domicílio, exames;https://www.edp.pt/particulares/servicos/plano-edp-saude/;verificar
+Plano ACP Saúde;ACP;Associação (automóvel);grátis para sócios / ~4€/mês;Future Healthcare;domicílio, enfermagem, análises ao domicílio, farmácia, especialidades;https://www.acp.pt/saude-e-seguros/para-a-sua-saude/plano-de-saude-gratuito;verificar preço
+ACP Saúde Oral;ACP;Plano dentário;66€/ano (132€ casal);Future Healthcare;dentária;;verificar URL
+DECO+ Plano+Saúde / Mais Saúde Já;DECO PROteste;Associação de consumidores;grátis com cartão DECO+ / ~5€/mês;a verificar;algumas especialidades (20–40€);https://www.deco.proteste.pt/cartao-deco-mais/saude-e-alimentacao/mais-saude-ja;verificar
+Walk'in;Clínicas Walk'in (Pingo Doce);Retalho / clínicas;desde 7€/mês (dados 2018);Clínicas próprias;MGF ilimitada, especialidades 50%, enfermagem, dentária;;verificar se ativo
+Cartão Saúda;Farmácias Portuguesas;Farmácias (fidelização);grátis;Farmácias Portuguesas;farmácia (pontos);https://www.farmaciasportuguesas.pt/;confirmado
+Cartão de Saúde Cruz Vermelha;Cruz Vermelha Portuguesa;Associação;a verificar;a verificar;a verificar;;verificar se ativo
+Sorriso Mais;Sorriso Mais;Plano dentário;a verificar;a verificar;dentária;;verificar
+Sorriso Mais Prime;Agilidade Prime Lda;Plano dentário;a verificar;a verificar;dentária;https://sorrisomaisprime.pt;verificar
+WildSmile Premium;WildSmile;Plano dentário;175€/ano (315€ casal);a verificar;dentária;;verificar URL
+WildSmile Smart;WildSmile;Plano dentário;95€/ano (171€ casal);a verificar;dentária;;verificar URL
+WildSmile Starter;WildSmile;Plano dentário;65€/ano (117,10€ casal);a verificar;dentária;;verificar URL
+Claro Dental;Claro Dental;Plano dentário;a verificar;a verificar;dentária;;verificar
+Future Healthcare (cartões próprios);Future Healthcare;Rede / gestora;a verificar;Future Healthcare (37.500+ prestadores);vários;;verificar
+Saúde Global;Saúde Global;Cartão de saúde;a verificar;a verificar;a verificar;;verificar
+Medilux 24;Medilux 24;Cartão de saúde;a verificar;a verificar;a verificar;;verificar
+Saúde 365 Dias;Saúde 365 Dias;Cartão de saúde;a verificar;a verificar;a verificar;;verificar
+Planuscard;ADE Group;Cartão de saúde;a verificar;a verificar;a verificar;;verificar se ativo
+Cartão Saúde Hospital Misericórdia Mealhada;Hospital da Misericórdia da Mealhada;Hospital local;desde 7,50€/mês (dados 2014);Hospital próprio;a verificar;;verificar se ativo
+keepWells (Keep Simples / Mais / Top);Well's / Continente;Retalho (seguro Generali, só clientes Cartão Continente);9,90€ / desde 14,38€ / desde 36,31€ por pessoa/mês;AdvanceCare;especialidades 25€, médico online grátis, ótica 20%, nutrição, aparelhos auditivos -150€, ortopedia 15%, dentária;https://keepwells.pt;confirmado (é seguro, não cartão)

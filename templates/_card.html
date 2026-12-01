@@ -1,0 +1,13 @@
+<article class="cartao{% if c.destaque %} destaque{% endif %}">
+  {% if c.destaque %}<span class="selo">Destaque</span>{% endif %}
+  <h3><a href="{{ base }}cartao/{{ c.id }}.html">{{ c.nome }}</a></h3>
+  <p class="empresa">{{ c.empresa }} · <span class="setor">{{ c.setor }}</span></p>
+  <p class="preco">{{ c.preco }}</p>
+  {% if c.especialidades %}
+  <ul class="tags">{% for e in c.especialidades[:6] %}<li>{{ esp_by_id[e].icone }} {{ esp_by_id[e].nome }}</li>{% endfor %}{% if c.especialidades|length > 6 %}<li>+{{ c.especialidades|length - 6 }}</li>{% endif %}</ul>
+  {% else %}<p class="aviso-mini">Serviços em atualização</p>{% endif %}
+  <div class="cartao-rodape">
+    {% if c.verificado %}<span class="ok">✓ Verificado no site oficial</span>{% else %}<span class="pend">Em verificação</span>{% endif %}
+    <a class="btn-sec" href="{{ base }}cartao/{{ c.id }}.html">Ver detalhes</a>
+  </div>
+</article>

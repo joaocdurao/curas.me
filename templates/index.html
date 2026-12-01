@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero">
+  <div class="wrap">
+    <h1>Que cuidado de saúde procura?</h1>
+    <p class="lead">Escolha a especialidade e veja que cartões de saúde têm acordo e desconto. {{ total }} cartões e planos em Portugal, num só lugar.</p>
+    <div class="pesquisa">
+      <input id="q" type="search" placeholder="Ex.: dentista, psicologia, óculos, fisioterapia…" autocomplete="off" aria-label="Pesquisar especialidade ou cartão">
+      <div id="sugestoes" class="sugestoes" hidden></div>
+    </div>
+  </div>
+</section>
+
+<section id="especialidades" class="wrap bloco">
+  <h2>Pesquisar por especialidade</h2>
+  <div class="grelha-esp">
+    {% for e in especialidades if e.cartoes %}
+    <a class="esp" href="especialidade/{{ e.id }}.html"><span class="esp-ic">{{ e.icone }}</span><span class="esp-nome">{{ e.nome }}</span><span class="esp-n">{{ e.cartoes|length }} cartões</span></a>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="cartoes" class="wrap bloco">
+  <div class="bloco-topo">
+    <h2>Todos os cartões e planos</h2>
+    <label class="filtro">Tipo
+      <select id="f-setor"><option value="">Todos</option>{% for s in setores %}<option>{{ s }}</option>{% endfor %}</select>
+    </label>
+  </div>
+  <div class="grelha-cartoes" id="lista">
+    {% for c in cartoes %}<div data-setor="{{ c.setor.split(' (')[0] }}">{% include "_card.html" %}</div>{% endfor %}
+  </div>
+</section>
+
+<section class="wrap bloco faixa">
+  <div>
+    <h2>Gere um cartão de saúde ou uma clínica?</h2>
+    <p>Apareça em destaque para quem procura a sua especialidade.</p>
+  </div>
+  <a class="btn" href="parcerias.html">Saber mais</a>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>window.ESPECIALIDADES = {{ especialidades|map(attribute='id')|list|tojson }}; window.ESP_NOMES = {{ especialidades|map(attribute='nome')|list|tojson }}; window.ESP_IC = {{ especialidades|map(attribute='icone')|list|tojson }};</script>
+<script src="static/app.js"></script>
+{% endblock %}

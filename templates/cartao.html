@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}{{ c.nome }}: preço, descontos e rede | Curas.me{% endblock %}
+{% block desc %}{{ c.nome }} ({{ c.empresa }}): preço {{ c.preco }}. Veja em que especialidades dá desconto e compare com outros cartões de saúde.{% endblock %}
+{% block main %}
+<section class="hero hero-pq">
+  <div class="wrap">
+    <p class="migalhas"><a href="{{ base }}index.html">Início</a> › <a href="{{ base }}index.html#cartoes">Cartões</a></p>
+    <h1>{{ c.nome }}</h1>
+    <p class="lead">{{ c.empresa }} · {{ c.setor }}</p>
+  </div>
+</section>
+<section class="wrap bloco ficha">
+  <div class="ficha-main">
+    <h2>Serviços e descontos</h2>
+    {% if c.especialidades %}
+    <ul class="tags tags-gr">{% for e in c.especialidades %}<li><a href="{{ base }}especialidade/{{ e }}.html">{{ esp_by_id[e].icone }} {{ esp_by_id[e].nome }}</a></li>{% endfor %}</ul>
+    <p>{{ c.servicos_texto }}</p>
+    {% else %}<p class="aviso-mini">Estamos a recolher a informação sobre os serviços deste cartão.</p>{% endif %}
+    <h2>Rede de prestadores</h2>
+    <p>{{ c.rede }}</p>
+  </div>
+  <aside class="ficha-lado">
+    <p class="rotulo">Preço</p>
+    <p class="preco-gr">{{ c.preco }}</p>
+    {% if c.url %}<a class="btn btn-bloco" href="{{ c.url }}" target="_blank" rel="noopener nofollow">Ver site oficial ↗</a>{% endif %}
+    <a class="btn-sec btn-bloco" href="{{ base }}comparar.html?c={{ c.id }}">Comparar com outros</a>
+    <p class="estado">{% if c.verificado %}<span class="ok">✓ Verificado no site oficial</span>{% else %}<span class="pend">Informação em verificação</span>{% endif %}<br><small>Atualizado a {{ c.atualizado }}</small></p>
+  </aside>
+</section>
+<section class="wrap bloco">
+  <p class="nota">Um cartão de saúde não é um seguro: dá acesso a preços com desconto numa rede de prestadores e, em regra, não cobre despesas. É gerido por {{ c.empresa }}; o Curas.me não tem relação com esta entidade. Encontrou um erro? <a href="{{ base }}contacto.html">Avise-nos</a>.</p>
+</section>
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}{{ esp.nome }}: cartões de saúde com desconto | Curas.me{% endblock %}
+{% block desc %}{{ esp.cartoes|length }} cartões e planos de saúde em Portugal com desconto ou acordo em {{ esp.nome|lower }}. Compare preços e condições.{% endblock %}
+{% block main %}
+<section class="hero hero-pq">
+  <div class="wrap">
+    <p class="migalhas"><a href="{{ base }}index.html">Início</a> › Especialidades</p>
+    <h1>{{ esp.icone }} {{ esp.nome }}</h1>
+    <p class="lead">{{ esp.cartoes|length }} cartões e planos de saúde com desconto ou acordo em {{ esp.nome|lower }}.</p>
+  </div>
+</section>
+<section class="wrap bloco">
+  <div class="grelha-cartoes">
+    {% for c in esp.cartoes %}{% include "_card.html" %}{% endfor %}
+  </div>
+  <p class="nota">Os descontos e preços variam por prestador e por região. Confirme sempre junto da entidade antes de aderir.</p>
+  <h2>Outras especialidades</h2>
+  <div class="tags-links">{% for e in especialidades if e.cartoes and e.id != esp.id %}<a href="{{ e.id }}.html">{{ e.icone }} {{ e.nome }}</a>{% endfor %}</div>
+</section>
+{% endblock %}

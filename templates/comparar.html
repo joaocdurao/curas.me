@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Comparar cartões de saúde | Curas.me{% endblock %}
+{% block main %}
+<section class="hero hero-pq"><div class="wrap"><h1>Comparar cartões de saúde</h1><p class="lead">Escolha até 3 cartões para ver lado a lado.</p></div></section>
+<section class="wrap bloco">
+  <div class="comp-sel">
+    {% for i in range(3) %}<select class="comp" aria-label="Cartão {{ i+1 }}"><option value="">Escolher cartão…</option>{% for c in cartoes %}<option value="{{ c.id }}">{{ c.nome }}</option>{% endfor %}</select>{% endfor %}
+  </div>
+  <div class="tabela-wrap"><table id="tabela" class="tabela"></table></div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>window.ESPECIALIDADES = {{ especialidades|map(attribute='id')|list|tojson }}; window.ESP_NOMES = {{ especialidades|map(attribute='nome')|list|tojson }}; window.ESP_IC = {{ especialidades|map(attribute='icone')|list|tojson }};</script>
+<script src="static/comparar.js"></script>
+{% endblock %}

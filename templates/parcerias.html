@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Anuncie e parcerias | Curas.me{% endblock %}
+{% block main %}
+<section class="hero hero-pq"><div class="wrap"><h1>Anuncie e parcerias</h1></div></section>
+<section class="wrap bloco texto">
+<p class="lead">O Curas.me é visitado por pessoas que procuram ativamente um cuidado de saúde e querem pagar menos. É o momento certo para apresentar o seu cartão, clínica ou serviço.</p>
+<div class="grelha-planos">
+  <div class="plano"><h3>Destaque em especialidade</h3><p>O seu cartão aparece em primeiro lugar, com selo de destaque, nas especialidades que escolher.</p></div>
+  <div class="plano"><h3>Ficha completa</h3><p>Página do seu cartão com logótipo, descrição, preços atualizados e ligação direta para a adesão.</p></div>
+  <div class="plano"><h3>Parcerias e afiliação</h3><p>Acordos de referenciação para cartões, clínicas, óticas, farmácias e outros prestadores.</p></div>
+</div>
+<p>Os destaques são sempre identificados como tal. A ordem dos restantes cartões e a informação apresentada não são influenciadas por parcerias.</p>
+<p><a class="btn" href="mailto:{{ email }}?subject=Parcerias%20Curas.me">Fale connosco: {{ email }}</a></p>
+</section>
+{% endblock %}

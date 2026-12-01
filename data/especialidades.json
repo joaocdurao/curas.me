@@ -1,0 +1,23 @@
+[
+ {"id": "medicina-geral", "nome": "Medicina geral e familiar", "icone": "🩺", "padrao": "\\bMGF\\b|medicina geral|consultas(?! de especialidade)|consultas 25|médico online"},
+ {"id": "especialidades", "nome": "Consultas de especialidade", "icone": "👩‍⚕️", "padrao": "especialidade"},
+ {"id": "dentista", "nome": "Dentista e saúde oral", "icone": "🦷", "padrao": "dent|higiene oral"},
+ {"id": "psicologia", "nome": "Psicologia", "icone": "🧠", "padrao": "psicolog"},
+ {"id": "pediatria", "nome": "Pediatria", "icone": "🧸", "padrao": "pediatr"},
+ {"id": "teleconsulta", "nome": "Teleconsulta / médico online", "icone": "💻", "padrao": "teleconsulta|online"},
+ {"id": "domicilio", "nome": "Médico ao domicílio", "icone": "🏠", "padrao": "domicílio"},
+ {"id": "exames", "nome": "Exames e análises", "icone": "🔬", "padrao": "exames|análises|raio-X|ECG|check-up"},
+ {"id": "fisioterapia", "nome": "Fisioterapia", "icone": "🦵", "padrao": "fisioterapia"},
+ {"id": "otica", "nome": "Ótica e óculos", "icone": "👓", "padrao": "ótica"},
+ {"id": "farmacia", "nome": "Farmácia", "icone": "💊", "padrao": "farmácia|medicamentos"},
+ {"id": "nutricao", "nome": "Nutrição", "icone": "🥗", "padrao": "nutrição"},
+ {"id": "enfermagem", "nome": "Enfermagem", "icone": "💉", "padrao": "enfermagem"},
+ {"id": "terapias-alternativas", "nome": "Terapias alternativas", "icone": "🌿", "padrao": "alternativ|não convencionais"},
+ {"id": "urgencias", "nome": "Urgências", "icone": "🚑", "padrao": "urgênc|transporte"},
+ {"id": "audicao", "nome": "Audição", "icone": "👂", "padrao": "auditiv"},
+ {"id": "ortopedia", "nome": "Ortopedia", "icone": "🦴", "padrao": "ortopedi"},
+ {"id": "dermatologia-estetica", "nome": "Dermatologia e estética", "icone": "✨", "padrao": "dermatolog|estética"},
+ {"id": "internamento", "nome": "Internamento e parto", "icone": "🏥", "padrao": "internamento|parto"},
+ {"id": "bem-estar", "nome": "Bem-estar e ginásios", "icone": "🧘", "padrao": "bem-estar"},
+ {"id": "animais", "nome": "Animais de estimação", "icone": "🐾", "padrao": "animais"}
+]

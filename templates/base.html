@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Curas.me: cartões de desconto de saúde em Portugal{% endblock %}</title>
+<meta name="description" content="{% block desc %}Encontre que cartões e planos de saúde dão desconto na especialidade de que precisa. Diretório independente de {{ total }} cartões de saúde em Portugal.{% endblock %}">
+<link rel="canonical" href="{{ site_url }}/{{ pagina|replace('index.html','') }}">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>➕</text></svg>">
+<link rel="stylesheet" href="{{ base }}static/style.css">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+</head>
+<body>
+<header class="topo">
+  <div class="wrap topo-in">
+    <a class="logo" href="{{ base }}index.html"><span class="logo-cruz">+</span>curas<span class="logo-me">.me</span></a>
+    <nav>
+      <a href="{{ base }}index.html#especialidades">Especialidades</a>
+      <a href="{{ base }}index.html#cartoes">Cartões</a>
+      <a href="{{ base }}comparar.html">Comparar</a>
+      <a href="{{ base }}parcerias.html" class="nav-cta">Parcerias</a>
+    </nav>
+  </div>
+</header>
+<main>
+{% block main %}{% endblock %}
+</main>
+<footer class="rodape">
+  <div class="wrap rodape-in">
+    <div>
+      <a class="logo" href="{{ base }}index.html"><span class="logo-cruz">+</span>curas<span class="logo-me">.me</span></a>
+      <p>Diretório independente de cartões e planos de desconto de saúde em Portugal. Não vendemos cartões nem prestamos cuidados de saúde.</p>
+    </div>
+    <div class="rodape-links">
+      <a href="{{ base }}sobre.html">Sobre</a>
+      <a href="{{ base }}parcerias.html">Anuncie e parcerias</a>
+      <a href="{{ base }}contacto.html">Contacto</a>
+      <a href="{{ base }}aviso-legal.html">Aviso legal</a>
+      <a href="{{ base }}privacidade.html">Privacidade</a>
+    </div>
+  </div>
+  <p class="wrap rodape-nota">Informação recolhida de fontes públicas e atualizada a {{ atualizado }}. Confirme sempre preços e condições junto de cada entidade. © {{ ano }} Curas.me</p>
+</footer>
+{% block scripts %}{% endblock %}
+</body>
+</html>
