@@ -1,0 +1,40 @@
+nome	tipo	moradacp	telefone	latlon	url	concelho	distrito
+Hospital da Luz Clínica de Águeda	Clínica	Avenida Calouste Gulbenkian, 16, 3750-102 Águeda	217 104 400	40.57755,-8.439238	agueda/pt/na-clinica/contactos-como-chegar	Águeda	Aveiro
+Hospital da Luz Clínica de Almancil	Clínica	Rua do Calvário, Edifício 19, Bloco A, R/C Esq., 8135-123 Almancil	217 104 400	37.08726,-8.03287	almancil/pt/na-clinica/contactos-como-chegar	Loulé	Faro
+Hospital da Luz Clínica da Amadora	Clínica	Praça Ernesto Melo Antunes, 1, 2700-339 Amadora	217 104 400	38.760693,-9.24354	amadora/pt/na-clinica/contactos-como-chegar	Amadora	Lisboa
+Hospital da Luz Clínica de Amarante	Clínica	Avenida General Vitorino Laranjeira, 4600-018 Amarante	217 104 400	41.273539,-8.07751	amarante/pt/na-clinica/contactos-como-chegar	Amarante	Porto
+Hospital da Luz Arrábida	Hospital	Praceta Henrique Moreira, 150, 4400-346 Vila Nova de Gaia	217 104 400	41.140829,-8.635562	arrabida/pt/no-hospital/contactos-como-chegar	Vila Nova de Gaia	Porto
+Hospital da Luz Aveiro	Hospital	Rua do Brasil, 21, 3800-009 Aveiro	217 104 400	40.637488,-8.636636	aveiro/pt/no-hospital/contactos-como-chegar	Aveiro	Aveiro
+Hospital da Luz Clínica do Caniço	Clínica	Rua Dr. Francisco Peres, Edifício Alfa, R/C, 9125-014 Caniço	217 104 400	32.652435,-16.841667	canico/pt/na-clinica/contactos-como-chegar	Santa Cruz (Madeira)	Madeira
+Hospital da Luz Clínica de Cantanhede	Clínica	Freixial Shopping, Loja 25, Lugar do Freixial, 3060-228 Cantanhede	217 104 400	40.349946,-8.58683	cantanhede/pt/na-clinica/contactos-como-chegar	Cantanhede	Coimbra
+Hospital da Luz Clínica da Carreira	Clínica	Rua Câmara Pestana, 24, 9000-043 Funchal	217 104 400	32.649382,-16.909755	carreira/pt/na-clinica/contactos-como-chegar	Funchal	Madeira
+Hospital da Luz Cerveira	Clínica	Avenida Manuel José Lebrão, 4920-280 Vila Nova de Cerveira	217 104 400	41.941425,-8.738439	cerveira/pt/na-clinica/contactos-como-chegar	Vila Nova de Cerveira	Viana do Castelo
+Hospital da Luz Coimbra	Hospital	Praceta Robalo Cordeiro, 1, 3020-479 Coimbra	217 104 400	40.224254,-8.424028	coimbra/pt/no-hospital/contactos-como-chegar	Coimbra	Coimbra
+Hospital da Luz Clínica da Covilhã	Clínica	Alameda da Europa, Lote 13, 6200-546 Covilhã	217 104 400	40.271821,-7.500991	covilha/pt/na-clinica/contactos-como-chegar	Covilhã	Castelo Branco
+Hospital da Luz Clínica Duarte Pacheco	Clínica	Rua de Nossa Sra. de Fátima, 2, 8100-259 Loulé	217 104 400	37.14097,-8.0208	duartepacheco/pt/na-clinica/contactos-como-chegar	Loulé	Faro
+Hospital da Misericórdia de Évora	Hospital	Évora	266 760 630	38.563703,-7.913482	https://www.hmevora.pt/pt/no-hospital/contactos-como-chegar	Évora	Évora
+Hospital da Luz Clínica da Figueira da Foz	Clínica	Rua Rancho das Cantarinhas, 1F, 3080-250 Figueira da Foz	217 104 400	40.16363,-8.86051	figueira-da-foz/pt/na-clinica/contactos-como-chegar	Figueira da Foz	Coimbra
+Hospital da Luz Funchal	Hospital	Rua 5 de Outubro, 115 e 116, 9000-216 Funchal	217 104 400	32.654319,-16.913698	funchal/pt/no-hospital/contactos-como-chegar	Funchal	Madeira
+Hospital da Luz Clínica da Gala	Clínica	Rua Fundação Bissaya Barreto, Centro Geriátrico Luís Viegas Nascimento, Gala, 3090-703 Figueira da Foz	217 104 400	40.133676,-8.858806	gala/pt/na-clinica/contactos-como-chegar	Figueira da Foz	Coimbra
+Hospital da Luz Guimarães	Hospital	Alameda dos Desportos, Santiago de Candoso, 4835-235 Guimarães	217 104 400	41.430222,-8.322741	guimaraes/pt/no-hospital/contactos-como-chegar	Guimarães	Braga
+Hospital da Luz Clínica de Leiria	Clínica	Rua Doutor João Soares, 548, 2400-448 Leiria	217 104 400	39.73947,-8.816326	leiria/pt/na-clinica/contactos-como-chegar	Leiria	Leiria
+Hospital da Luz Lisboa	Hospital	Avenida Lusíada, 100, 1500-650 Lisboa	217 104 400	38.755959,-9.193212	lisboa/pt/no-hospital/contactos-como-chegar	Lisboa	Lisboa
+Hospital da Luz Loulé	Hospital	Largo Tenente Cabeçadas, 8100-524 Loulé	217 104 400	37.13697,-8.02169	loule/pt/no-hospital/contactos-como-chegar	Loulé	Faro
+Hospital da Luz Clínica Luísa Todi	Clínica	Avenida Luísa Todi, 287A e 287 Piso 1, 2900-464 Setúbal	217 104 400	38.521656,-8.899569	luisatodi/pt/na-clinica/contactos-como-chegar	Setúbal	Setúbal
+Hospital da Luz Clínica de Odivelas	Clínica	Rua Pulido Valente, 39D, Urbanização Colinas do Cruzeiro, 2675-671 Odivelas	217 104 400	38.79118,-9.18793	odivelas/pt/na-clinica/contactos-como-chegar	Odivelas	Lisboa
+Hospital da Luz Oeiras	Hospital	R. Coro Santo Amaro Oeiras, 12, 2780-379 Oeiras	217 104 400	38.701479,-9.305388	oeiras/pt/no-hospital/contactos-como-chegar	Oeiras	Lisboa
+Hospital da Luz Oiã	Hospital	Rua Dr. Ângelo Graça, 3770-908 Oiã	217 104 400	40.54283,-8.53627	oia/pt/no-hospital/contactos-como-chegar	Oliveira do Bairro	Aveiro
+Hospital da Luz Clínica de Olhão	Clínica	Avenida D. João VI, 100, Ria Shopping, Piso 2, 8700-137 Olhão	217 104 400	37.03527,-7.8404	olhao/pt/na-clinica/contactos-como-chegar	Olhão	Faro
+Hospital da Luz Clínica de Pombal	Clínica	Avenida Heróis do Ultramar, 30, 3100-462 Pombal	217 104 400	39.917019,-8.623608	pombal/pt/na-clinica/contactos-como-chegar	Pombal	Leiria
+Hospital da Luz Clínica do Porto	Clínica	Rua Beato Inácio Azevedo, 61/85, 4100-284 Porto	217 104 400	41.161557,-8.649942	porto/pt/na-clinica/contactos-como-chegar	Porto	Porto
+Hospital da Luz Póvoa de Varzim	Hospital	Rua Dom Manuel I, 183, 4490-592 Póvoa de Varzim	217 104 400	41.394131,-8.76395	povoa-de-varzim/pt/no-hospital/contactos-como-chegar	Póvoa de Varzim	Porto
+Hospital da Luz Clínica da Ria	Clínica	Rua General José Domingues Peres, 40, 3800-404 Aveiro	217 104 400	40.64289,-8.638412	ria/pt/na-clinica/contactos-como-chegar	Aveiro	Aveiro
+Hospital da Luz Ribatejo	Hospital	Rotunda Dr. Luís António Sousa e Silva, 7, 2000-835 Santarém	217 104 400	39.215774,-8.690134	ribatejo/pt/no-hospital/contactos-como-chegar	Santarém	Santarém
+Hospital da Luz Clínica Santa Maria da Feira	Clínica	Rua Comendador Sá Couto, 95, 4520-192 Santa Maria da Feira	217 104 400	40.926016,-8.549239	santamariafeira/pt/na-clinica/contactos-como-chegar	Santa Maria da Feira	Aveiro
+Hospital da Luz Setúbal	Hospital	Estrada Nacional 10, km 37, 2900-722 Setúbal	217 104 400	38.533,-8.909655	setubal/pt/no-hospital/contactos-como-chegar	Setúbal	Setúbal
+Hospital da Luz Clínica da Solum	Clínica	Praça 25 de Abril, 3, 3030-322 Coimbra	217 104 400	40.201412,-8.406739	coimbra-solum/pt/na-clinica/contactos-como-chegar	Coimbra	Coimbra
+Hospital da Luz Clínica de Tavira	Clínica	Rua Almirante Cândido dos Reis, 247, Tavira Plaza, Piso 1, 8800-318 Tavira	217 104 400	37.13019,-7.63812	tavira/pt/na-clinica/contactos-como-chegar	Tavira	Faro
+Hospital da Luz Torres de Lisboa	Hospital	Rua Tomás da Fonseca, Edifícios B, D, E, F e H, 1600-209 Lisboa	217 104 400	38.756791,-9.175852	torres-de-lisboa/pt/no-hospital/contactos-como-chegar	Lisboa	Lisboa
+Hospital da Luz Clínica Vila Franca de Xira	Clínica	Rua Dr. Luís César Rodrigues Pereira, 3, 2600-178 Vila Franca de Xira	217 104 400	38.953185,-8.992173	vilafrancaxira/pt/na-clinica/contactos-como-chegar	Vila Franca de Xira	Lisboa
+Hospital da Luz Vila Real	Hospital	Avenida Carvalho Araújo, 55, 5000-657 Vila Real	217 104 400	41.29588,-7.746419	vila-real/pt/no-hospital/contactos-como-chegar	Vila Real	Vila Real
+Hospital da Luz Clínica de Vilamoura	Clínica	Avenida Tivoli, Edifício Alcharb, Fração E, R/C, Vilamoura, 8125-410 Quarteira	217 104 400	37.07611,-8.11522	vilamoura/pt/na-clinica/contactos-como-chegar	Loulé	Faro

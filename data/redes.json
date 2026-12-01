@@ -1,0 +1,10 @@
+[
+ {"id": "cuf", "nome": "Rede CUF", "descricao": "Hospitais, clínicas e centros de saúde do grupo CUF.", "dimensao": "60 unidades", "pesquisa_url": "https://www.cuf.pt/hospitais-e-clinicas", "ficheiro": "cuf.tsv", "base_url": "https://www.cuf.pt/hospitais-e-clinicas/"},
+ {"id": "luz", "nome": "Rede Hospital da Luz", "descricao": "Hospitais e clínicas do grupo Luz Saúde.", "dimensao": "39 unidades", "pesquisa_url": "https://www.hospitaldaluz.pt/pt/sobre/contactos-hospitais-e-clinicas", "ficheiro": "luz.tsv", "base_url": "https://www.hospitaldaluz.pt/"},
+ {"id": "lusiadas", "nome": "Rede Lusíadas Saúde", "descricao": "Hospitais e clínicas do grupo Lusíadas Saúde.", "dimensao": "17 hospitais e clínicas", "pesquisa_url": "https://www.lusiadas.pt/hospitais-clinicas", "ficheiro": "lusiadas.tsv", "base_url": "https://www.lusiadas.pt/hospitais-clinicas/"},
+ {"id": "trofa", "nome": "Rede Trofa Saúde", "descricao": "Hospitais e clínicas do grupo Trofa Saúde, sobretudo no Norte.", "dimensao": "26 unidades", "pesquisa_url": "https://www.trofasaude.pt/hospitais/", "ficheiro": "trofa.tsv", "base_url": "https://www.trofasaude.pt/"},
+ {"id": "medicare", "nome": "Rede de Saúde Medicare", "descricao": "Rede convencionada própria da Medicare: hospitais, clínicas, dentistas, óticas, farmácias e mais.", "dimensao": "mais de 17.500 prestadores", "pesquisa_url": "https://www.medicare.pt/rede-medica"},
+ {"id": "future", "nome": "Rede Médica Future Healthcare", "descricao": "Rede gerida pela Future Healthcare, usada por vários cartões (Saúde Prime, CTT, Vodafone, ACP e outros).", "dimensao": "mais de 50.000 prestadores", "pesquisa_url": "https://future-health.care/pt-pt-rede-medica-future-healthcare/"},
+ {"id": "advancecare", "nome": "Rede AdvanceCare", "descricao": "Rede de prestadores gerida pela AdvanceCare.", "dimensao": "", "pesquisa_url": "https://rede-prestadores.advancecare.pt/"},
+ {"id": "multicare", "nome": "Rede Multicare", "descricao": "Rede de prestadores da Multicare.", "dimensao": "", "pesquisa_url": "https://pesquisa-prestadores.multicare.pt/HSPR_HealthSearchProv/"}
+]

@@ -10,7 +10,10 @@
   "url": "https://www.medicare.pt/planos/platinium-mais-vida",
   "estado": "confirmado",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "medicare"
+  ]
  },
  {
   "id": "medicare-plano-empresas",
@@ -23,7 +26,10 @@
   "url": "https://www.medicare.pt/planos/empresas",
   "estado": "confirmado",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "medicare"
+  ]
  },
  {
   "id": "cartao-saude-ami",
@@ -36,7 +42,11 @@
   "url": "https://ami.org.pt",
   "estado": "confirmado (regulamento 2024)",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "cuf",
+   "lusiadas"
+  ]
  },
  {
   "id": "smile-up-total-saude",
@@ -49,7 +59,8 @@
   "url": "",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "plano-de-saude-ctt",
@@ -62,7 +73,13 @@
   "url": "",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "future",
+   "cuf",
+   "lusiadas",
+   "trofa"
+  ]
  },
  {
   "id": "ctt-plano-dental-familiar",
@@ -75,7 +92,10 @@
   "url": "",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "future"
+  ]
  },
  {
   "id": "saude-prime-saude-ideal",
@@ -88,7 +108,10 @@
   "url": "https://saudeprime.pt",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "future"
+  ]
  },
  {
   "id": "saude-prime-base",
@@ -101,7 +124,10 @@
   "url": "https://saudeprime.pt",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "future"
+  ]
  },
  {
   "id": "saude-prime-plano-saude-oral",
@@ -114,7 +140,10 @@
   "url": "https://saudeprime.pt",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "future"
+  ]
  },
  {
   "id": "portinsurance-health-care-prestige",
@@ -127,7 +156,8 @@
   "url": "",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "portinsurance-health-care-gold",
@@ -140,7 +170,8 @@
   "url": "",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "portinsurance-dental-vip",
@@ -153,7 +184,8 @@
   "url": "",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "healthcare-assistance-global-s-card",
@@ -166,7 +198,8 @@
   "url": "",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "healthcare-assistance-global-card",
@@ -179,7 +212,8 @@
   "url": "",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "agilcare-plano-de-saude-dental",
@@ -192,7 +226,8 @@
   "url": "https://www.agilcare.pt/plano-saude/",
   "estado": "confirmado (nov 2026)",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "plano-montepio-saude",
@@ -205,7 +240,11 @@
   "url": "https://www.montepio.org/saude/plano-montepio-saude/",
   "estado": "confirmado (jul 2026)",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "advancecare",
+   "cuf"
+  ]
  },
  {
   "id": "plano-cuf",
@@ -218,7 +257,10 @@
   "url": "https://www.cuf.pt/plano-mais-cuf",
   "estado": "confirmado (2026)",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "cuf"
+  ]
  },
  {
   "id": "plano-cuf-global",
@@ -231,7 +273,10 @@
   "url": "https://www.cuf.pt/plano-mais-cuf",
   "estado": "confirmado (2026)",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "cuf"
+  ]
  },
  {
   "id": "luz-on-prime",
@@ -244,7 +289,10 @@
   "url": "https://www.hospitaldaluz.pt",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "luz"
+  ]
  },
  {
   "id": "lusiadas-plan",
@@ -257,7 +305,10 @@
   "url": "",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "lusiadas"
+  ]
  },
  {
   "id": "trofa-saude-universal",
@@ -270,7 +321,10 @@
   "url": "",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "trofa"
+  ]
  },
  {
   "id": "trofa-saude-plus",
@@ -283,7 +337,10 @@
   "url": "",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "trofa"
+  ]
  },
  {
   "id": "trofa-saude-premium",
@@ -296,7 +353,10 @@
   "url": "",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "trofa"
+  ]
  },
  {
   "id": "meo-care-saude",
@@ -309,7 +369,10 @@
   "url": "https://www.meo.pt/care",
   "estado": "confirmado (2026)",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "multicare"
+  ]
  },
  {
   "id": "plano-de-saude-vodafone",
@@ -322,7 +385,10 @@
   "url": "https://www.vodafone.pt/plano-de-saude-vodafone.html",
   "estado": "verificar se ativo",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "future"
+  ]
  },
  {
   "id": "plano-edp-saude",
@@ -335,7 +401,8 @@
   "url": "https://www.edp.pt/particulares/servicos/plano-edp-saude/",
   "estado": "verificar",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "plano-acp-saude",
@@ -348,7 +415,10 @@
   "url": "https://www.acp.pt/saude-e-seguros/para-a-sua-saude/plano-de-saude-gratuito",
   "estado": "verificar preço",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "future"
+  ]
  },
  {
   "id": "acp-saude-oral",
@@ -361,7 +431,10 @@
   "url": "",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "future"
+  ]
  },
  {
   "id": "deco-plano-saude-mais-saude-ja",
@@ -374,7 +447,8 @@
   "url": "https://www.deco.proteste.pt/cartao-deco-mais/saude-e-alimentacao/mais-saude-ja",
   "estado": "verificar",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "walk-in",
@@ -387,7 +461,8 @@
   "url": "",
   "estado": "verificar se ativo",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "cartao-sauda",
@@ -400,7 +475,8 @@
   "url": "https://www.farmaciasportuguesas.pt/",
   "estado": "confirmado",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "cartao-de-saude-cruz-vermelha",
@@ -413,7 +489,8 @@
   "url": "",
   "estado": "verificar se ativo",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "sorriso-mais",
@@ -426,7 +503,8 @@
   "url": "",
   "estado": "verificar",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "sorriso-mais-prime",
@@ -439,7 +517,8 @@
   "url": "https://sorrisomaisprime.pt",
   "estado": "verificar",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "wildsmile-premium",
@@ -452,7 +531,8 @@
   "url": "",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "wildsmile-smart",
@@ -465,7 +545,8 @@
   "url": "",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "wildsmile-starter",
@@ -478,7 +559,8 @@
   "url": "",
   "estado": "verificar URL",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "claro-dental",
@@ -491,7 +573,8 @@
   "url": "",
   "estado": "verificar",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "future-healthcare-cartoes-proprios",
@@ -504,7 +587,10 @@
   "url": "",
   "estado": "verificar",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "future"
+  ]
  },
  {
   "id": "saude-global",
@@ -517,7 +603,8 @@
   "url": "",
   "estado": "verificar",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "medilux-24",
@@ -530,7 +617,8 @@
   "url": "",
   "estado": "verificar",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "saude-365-dias",
@@ -543,7 +631,8 @@
   "url": "",
   "estado": "verificar",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "planuscard",
@@ -556,7 +645,8 @@
   "url": "",
   "estado": "verificar se ativo",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "cartao-saude-hospital-misericordia-mealhada",
@@ -569,7 +659,8 @@
   "url": "",
   "estado": "verificar se ativo",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": []
  },
  {
   "id": "keepwells-keep-simples-mais-top",
@@ -582,6 +673,9 @@
   "url": "https://keepwells.pt",
   "estado": "confirmado (é seguro, não cartão)",
   "destaque": false,
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-01",
+  "redes": [
+   "advancecare"
+  ]
  }
 ]

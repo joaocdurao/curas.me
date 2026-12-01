@@ -1,0 +1,61 @@
+nome	tipo	morada	cp	telefone	lat	lon	url	concelho	distrito
+Hospital CUF Açores	Hospital	Alameda do Conhecimento, nº 3	9560-421 Lagoa	+351 296 248 000	37.749032	-25.582957	hospital-cuf-acores	Lagoa (Açores)	Açores
+Clínica CUF Almada	Clínica	Rua Manuel Tito de Morais, 2	2825-146 Caparica	+351 219 019 000	38.666333	-9.1975	clinica-cuf-almada	Almada	Setúbal
+Centro de Saúde CUF Alverca	Centro de saúde	Rua Mercado do Choupal 2	2615-010 Alverca do Ribatejo	+351 214 077 943	38.902056	-9.038694	centro-de-saude-cuf-alverca	Vila Franca de Xira	Lisboa
+Hospital CUF Alvor	Hospital	Sítio Cruz da Bota Lote 27, Estrada de Alvor	8500-322 Portimão	+351 282 420 400	37.13038	-8.581828	hospital-cuf-alvor	Portimão	Faro
+Hospital CUF Arrifana de Sousa - Penafiel	Hospital	Largo Santo António dos Capuchos	4560-454 Penafiel	+351 255 249 500	41.208647	-8.284992	hospital-cuf-arrifana-de-sousa	Penafiel	Porto
+Clínica CUF Av. Gulbenkian - Faro	Clínica	Avenida Calouste Gulbenkian, Lote MS, R/C DT	8000-072 Faro	+351 282 420 400	37.026292	-7.934768	clinica-cuf-av-gulbenkian-faro	Faro	Faro
+Clínica CUF Belém - Lisboa	Clínica	Rua Manuel Maria Viana, 4	1300-383 Lisboa	+351 213 612 300	38.699444	-9.182222	clinica-cuf-belem	Lisboa	Lisboa
+Centro de Saúde CUF Benfica - Lisboa	Centro de saúde	Estrada de Benfica, 709 A	1500-550 Lisboa	+351 214 077 943	38.750528	-9.201278	centro-de-saude-cuf-benfica-lisboa	Lisboa	Lisboa
+Clínica CUF Medicina Dentária Braamcamp - Lisboa	Clínica dentária	Rua Braamcamp, nº 40B	1250-050 Lisboa	+351 213 926 199	38.723108	-9.151465	clinica-cuf-medicina-dentaria-braamcamp	Lisboa	Lisboa
+Centro de Saúde CUF Campo de Ourique - Lisboa	Centro de saúde	Rua Ferreira Borges 17C	1350-133 Lisboa	+351 214 077 943	38.716139	-9.164167	centro-de-saude-cuf-campo-de-ourique-lisboa	Lisboa	Lisboa
+Hospital CUF Cascais	Hospital	Rua Fernão Lopes, 60, Cobre	2750-663 Cascais	+351 211 141 400	38.708767	-9.432623	hospital-cuf-cascais	Cascais	Lisboa
+Clínica CUF Chinicato - Lagos	Clínica	Urb. Industrial da Marateca, Lote 4	8600-314 Lagos	+351 282 420 400	37.127287	-8.670359	clinica-cuf-chinicato-lagos	Lagos	Faro
+Hospital CUF Coimbra	Hospital	Rua Camilo Pessanha, nº 1	3000-600 Coimbra	+351 239 700 720	40.224676	-8.418107	hospital-cuf-coimbra	Coimbra	Coimbra
+Hospital CUF Descobertas - Lisboa	Hospital	Rua Mário Botas (Parque das Nações)	1998-018 Lisboa	+351 210 025 200	38.756944	-9.098333	hospital-cuf-descobertas-lisboa	Lisboa	Lisboa
+Clínica CUF Estádio José Alvalade - Lisboa	Clínica	Rua Prof. Fernando da Fonseca (Estádio José Alvalade)	1600-616 Lisboa	+351 210 019 500	38.76	-9.161111	clinica-cuf-estadio-jose-alvalade-lisboa	Lisboa	Lisboa
+Hospital CUF Faro	Hospital	Urbanização Casal de Gambelas, Lote 2, Gambelas	8005-226 Faro	+351 282 420 400	37.04565	-7.968448	hospital-cuf-faro	Faro	Faro
+Clínica CUF Funchal	Clínica	Rua do Hospital Velho, nº 23-A	9060-129 Funchal	+351 291 003 300	32.649205	-16.903327	clinica-cuf-funchal	Funchal	Madeira
+Clínica CUF Guia - AlgarveShopping	Clínica	Centro Comercial AlgarveShopping Piso 1, Loja A0104, Guia	8200-417 Albufeira	+351 282 420 400	37.128245	-8.280432	clinica-cuf-guia-algarveshopping	Albufeira	Faro
+Clínica CUF Imagiologia Pombal - Almada	Clínica	Avenida Professor Egas Moniz, 40G	2800-066 Almada	+351 212 729 310	38.67455	-9.16052	clinica-cuf-imagiologia-pombal-almada	Almada	Setúbal
+Clínica CUF Medicina Dentária Infante - Funchal	Clínica dentária	Praça do Turista, Av. do Infante 1F, São Martinho	9000-021 Funchal	+351 291 003 300	32.643058	-16.921357	clinica-cuf-medicina-dentaria-infante-funchal	Funchal	Madeira
+Hospital CUF Leiria	Hospital	Praça Comendador Artur Meneses, nº 1	2400-100 Leiria	+351 244 077 200	39.74286	-8.81833	hospital-cuf-leiria	Leiria	Leiria
+Centro de Saúde CUF Linda-a-Velha - Oeiras	Centro de saúde	Avenida 25 Abril de 1974, n.º 25, Loja 16	2795-198 Linda-a-Velha	+351 214 077 943	38.715306	-9.241139	centro-de-saude-cuf-linda-velha-oeiras	Oeiras	Lisboa
+Clínica CUF Loulé - MAR Shopping Algarve	Clínica	Mar Shopping Algarve, Loja 0-14, Lugar dos Caliços, Esteval	8135-014 Almancil	+351 282 420 400	37.099214	-7.996034	clinica-cuf-loule-mar-shopping-algarve	Loulé	Faro
+Clínica CUF Lousada	Clínica	Rua Dr. Afonso Quintela, 46	4620-655 Lousada	+351 255 812 800	41.27757	-8.27959	clinica-cuf-lousada	Lousada	Porto
+Hospital CUF Madeira	Hospital	Avenida Mário Soares, nº 143	9000-783 Funchal	+351 291 003 300	32.647752	-16.941524	hospital-cuf-madeira	Funchal	Madeira
+Clínica CUF Mafra	Clínica	Rua Engenheiro João Manuel de Almeida Borges, 4	2640-453 Mafra	+351 261 000 160	38.945137	-9.354579	clinica-cuf-mafra	Mafra	Lisboa
+Clínica CUF Marco de Canaveses	Clínica	Rua Largo da Feira, 403	4630-419 Marco de Canaveses	+351 255 718 180	41.179985	-8.236822	clinica-cuf-marco-de-canaveses	Marco de Canaveses	Porto
+Centro de Saúde CUF Massamá - Sintra	Centro de saúde	Avenida 25 de Abril, nº 124	2745-862 Massamá	+351 214 077 943	38.753111	-9.285833	centro-de-saude-cuf-massama-sintra	Sintra	Lisboa
+Centro de Saúde CUF Mem Martins - Sintra	Centro de saúde	Avenida Chaby Pinheiro, 25	2725-265 Algueirão-Mem Martins	+351 214 077 943	38.796778	-9.344444	centro-de-saude-cuf-mem-martins-sintra	Sintra	Lisboa
+Centro de Saúde CUF Mercado 1º de Maio - Barreiro	Centro de saúde	Rua Doutor Eusébio Leão, nº 29 B	2830-302 Barreiro	+351 214 077 943	38.661997	-9.079055	centro-de-saude-cuf-mercado-1o-de-maio-barreiro	Barreiro	Setúbal
+Clínica CUF Miraflores	Clínica	Alameda Fernão Lopes, 16	1495-190 Algés	+351 211 129 550	38.714167	-9.225556	clinica-cuf-miraflores	Oeiras	Lisboa
+Clínica CUF Montenegro - Faro	Clínica	R. Tomé da Costa	8005-303 Faro	+351 282 420 400	37.036089	-7.957845	clinica-cuf-montenegro-faro	Faro	Faro
+Clínica CUF Montijo	Clínica	Rua Joaquim de Almeida	2870-344 Montijo	+351 211 598 600	38.707289	-8.962725	clinica-cuf-montijo	Montijo	Setúbal
+Clínica CUF Nova SBE - Carcavelos	Clínica	Campus de Carcavelos, Rua da Holanda 1	2775-405 Carcavelos	+351 211 531 000	38.680109	-9.327765	clinica-cuf-nova-sbe-carcavelos	Cascais	Lisboa
+Clínica CUF Odemira	Clínica	Av. Gago Coutinho R/C	7630-168 Odemira	+351 269 630 370	37.599201	-8.642855	clinica-cuf-odemira	Odemira	Beja
+Centro de Saúde CUF Odivelas	Centro de saúde	Rua José Gomes Monteiro Bloco D, 4A	2675-395 Odivelas	+351 214 077 943	38.7925	-9.173667	centro-de-saude-cuf-odivelas	Odivelas	Lisboa
+Clínica CUF Paredes	Clínica	Rua Dr. António Mendes Moreira, 37	4580-044 Paredes	+351 255 780 550	41.209562	-8.330945	clinica-cuf-paredes	Paredes	Porto
+Clínica CUF Penafiel	Clínica	Rua Fonte do Carvalho	4560-466 Penafiel	+351 255 718 100	41.21068	-8.28271	clinica-cuf-penafiel	Penafiel	Porto
+Centro de Saúde CUF Pombal - Almada	Centro de saúde	Rua Nuno Álvares Botelho nº 22 C	2800-179 Almada	+351 214 077 943	38.674898	-9.162442	centro-de-saude-cuf-pombal-almada	Almada	Setúbal
+Hospital CUF Porto	Hospital	Estrada da Circunvalação, 14341	4100-180 Porto	+351 220 039 000	41.176142	-8.67127	hospital-cuf-porto	Porto	Porto
+Instituto CUF Porto	Clínica	R. Fonte das Sete Bicas, 170	4460-188 Senhora da Hora	+351 220 033 500	41.181887	-8.653149	instituto-cuf-porto	Matosinhos	Porto
+Centro de Saúde CUF Praça de Alvalade - Lisboa	Centro de saúde	Praça de Alvalade n.º 16A	1700-038 Lisboa	+351 214 077 943	38.752861	-9.143306	centro-de-saude-cuf-praca-de-alvalade-lisboa	Lisboa	Lisboa
+Clínica CUF Quinta da Lomba - Barreiro	Clínica	Edifício CUF, Rua São Tomé e Príncipe, Q.ta da Lomba	2830-209 Barreiro	+351 212 066 607	38.64373	-9.06122	clinica-cuf-quinta-da-lomba-barreiro	Barreiro	Setúbal
+Clínica CUF S. Brás de Alportel	Clínica	Rua Machado dos Santos	8150-158 São Brás de Alportel	+351 282 420 400	37.156215	-7.887922	clinica-cuf-s-bras-de-alportel	São Brás de Alportel	Faro
+Clínica CUF S. Domingos de Rana	Clínica	Rua Afonso de Albuquerque, 195	2785-578 São Domingos de Rana	+351 214 549 450	38.701111	-9.34	clinica-cuf-s-domingos-rana	Cascais	Lisboa
+Clínica CUF S. Gonçalo - Lagos	Clínica	Edifício Panorama, Rua Vasco da Gama	8600-722 Lagos	+351 282 420 400	37.107126	-8.676757	clinica-cuf-s-goncalo-lagos	Lagos	Faro
+Clínica CUF S. João da Madeira	Clínica	Rua António José Oliveira Júnior, 137	3700-203 São João da Madeira	+351 256 036 400	40.900343	-8.495662	clinica-cuf-s-joao-da-madeira	São João da Madeira	Aveiro
+Clínica CUF Medicina Dentária Santarém	Clínica dentária	Largo Cândido dos Reis nº 10	2000-241 Santarém	+351 213 926 199	39.233337	-8.686058	clinica-cuf-medicina-dentaria-santarem	Santarém	Santarém
+Hospital CUF Santarém	Hospital	Rua Zeferino Silva, nº 39 a 51	2005-321 Santarém	+351 243 240 240	39.242649	-8.703708	hospital-cuf-santarem	Santarém	Santarém
+Clínica CUF Medicina Dentária Seminário - Funchal	Clínica dentária	R. do Seminário nº 10 Piso 1	9050-022 Funchal	+351 291 003 300	32.650334	-16.906326	clinica-cuf-medicina-dentaria-seminario-funchal	Funchal	Madeira
+Hospital CUF Sines	Hospital	Av. General Humberto Delgado, Lote 7	7520-103 Sines	+351 269 630 370	37.959337	-8.863032	hospital-cuf-sines	Sines	Setúbal
+Hospital CUF Sintra	Hospital	Avenida Raúl Solnado, nº 8	2710-204 Sintra	+351 211 144 850	38.781096	-9.355265	hospital-cuf-sintra	Sintra	Lisboa
+Hospital CUF Tejo - Lisboa	Hospital	Avenida José Manuel de Mello, nº 171	1350-345 Lisboa	+351 213 926 100	38.703544	-9.173313	hospital-cuf-tejo	Lisboa	Lisboa
+Centro de Saúde CUF Telheiras - Lisboa	Centro de saúde	Rua Projectada à Azinhaga dos Ulmeiros (dentro do Pingo Doce)	1600-776 Lisboa	+351 214 077 943	38.751389	-9.173	centro-de-saude-cuf-telheiras-lisboa	Lisboa	Lisboa
+Hospital CUF Torres Vedras	Hospital	Rua João Carlos Júnior, 5	2560-253 Torres Vedras	+351 261 008 000	39.080258	-9.258643	hospital-cuf-torres-vedras	Torres Vedras	Lisboa
+Hospital CUF Trindade - Porto	Hospital	Rua da Trindade Nº 61	4000-541 Porto	+351 222 075 900	41.151679	-8.609719	hospital-cuf-trindade-porto	Porto	Porto
+Clínica CUF Vila Nova de Milfontes	Clínica	R. Custódio Brás Pacheco, 247	7645-223 Vila Nova de Milfontes	+351 269 630 370	37.731635	-8.77433	clinica-cuf-vila-nova-de-milfontes	Odemira	Beja
+Clínica CUF Vila Real de Santo António	Clínica	Complexo Desportivo de VRSA, Estrada da Mata	8900-261 Vila Real de Santo António	+351 282 420 400	37.187689	-7.418999	clinica-cuf-vila-real-de-santo-antonio	Vila Real de Santo António	Faro
+Clínica CUF Vilamoura	Clínica	Rua das Amoreiras, nº 1, Vilamoura	8125-507 Quarteira	+351 282 420 400	37.083294	-8.118777	clinica-cuf-vilamoura	Loulé	Faro
+Hospital CUF Viseu	Hospital	Rua do Belo Horizonte, nº 12 e 14	3500-612 Viseu	+351 232 071 111	40.64569	-7.911068	hospital-cuf-viseu	Viseu	Viseu

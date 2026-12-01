@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}Prestadores de saúde com cartão de desconto | Curas.me{% endblock %}
+{% block desc %}Encontre hospitais e clínicas perto de si e veja que cartões de saúde aceitam. Pesquise por especialidade, distrito e concelho.{% endblock %}
+{% block main %}
+<section class="hero hero-pq">
+  <div class="wrap">
+    <p class="migalhas"><a href="{{ base }}index.html">Início</a> › Prestadores</p>
+    <h1>Encontre um prestador perto de si</h1>
+    <p class="lead">Hospitais, clínicas e centros de saúde e os cartões de desconto que aceitam.</p>
+  </div>
+</section>
+<section class="wrap bloco">
+  <form class="filtros-prest" id="filtros" onsubmit="return false">
+    <label class="filtro">Nome ou local<input id="p-q" type="search" placeholder="Ex.: Braga, CUF, Lusíadas…"></label>
+    <label class="filtro">Especialidade
+      <select id="p-esp"><option value="">Todas</option>{% for e in especialidades if e.n_prestadores %}<option value="{{ e.id }}">{{ e.icone }} {{ e.nome }}</option>{% endfor %}</select></label>
+    <label class="filtro">Distrito
+      <select id="p-dist"><option value="">Todos</option>{% for d in distritos %}<option>{{ d }}</option>{% endfor %}</select></label>
+    <label class="filtro">Concelho
+      <select id="p-conc"><option value="">Todos</option></select></label>
+    <label class="filtro">Tipo
+      <select id="p-tipo"><option value="">Todos</option>{% for t in tipos %}<option>{{ t }}</option>{% endfor %}</select></label>
+    <label class="filtro">Cartão
+      <select id="p-cartao"><option value="">Todos</option>{% for c in cartoes_com_rede %}<option value="{{ c.id }}">{{ c.nome }}</option>{% endfor %}</select></label>
+  </form>
+  <p id="p-total" class="p-total"></p>
+  <div id="p-lista" class="lista-prest"></div>
+  <div class="faixa faixa-sm">
+    <div>
+      <h2>Não encontra o que procura?</h2>
+      <p>Ainda estamos a juntar as redes dos cartões. Até lá, cada ficha de cartão tem a ligação para a pesquisa oficial da rede, com todos os prestadores.</p>
+    </div>
+    <a class="btn" href="sou-prestador.html">É prestador? Registe-se</a>
+  </div>
+  <p class="nota">Lista com base na informação pública de cada rede. Confirme sempre junto do prestador se o seu cartão é aceite antes de marcar.</p>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>window.CARTOES_NOMES = {{ cartoes_com_rede|map(attribute='id')|list|tojson }}; window.CARTOES_LBL = {{ cartoes_com_rede|map(attribute='nome')|list|tojson }};</script>
+<script src="static/prestadores.js"></script>
+{% endblock %}
