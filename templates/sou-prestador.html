@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Sou prestador: registe a sua clínica | Curas.me{% endblock %}
+{% block desc %}Clínicas, consultórios e profissionais de saúde: registem-se no Curas.me e indiquem os cartões de desconto que aceitam.{% endblock %}
+{% block main %}
+<section class="hero hero-pq"><div class="wrap">
+  <p class="migalhas"><a href="{{ base }}index.html">Início</a> › <a href="{{ base }}prestadores.html">Prestadores</a> › Sou prestador</p>
+  <h1>Registe a sua clínica ou consultório</h1>
+  <p class="lead">Apareça a quem procura a sua especialidade com o cartão de desconto que tem. O registo é gratuito.</p>
+</div></section>
+<section class="wrap bloco texto">
+  <form id="f-prest" class="form-prest">
+    <label>Nome da clínica ou profissional *<input name="Nome" required></label>
+    <label>Tipo *<select name="Tipo" required><option>Clínica</option><option>Consultório / profissional</option><option>Clínica dentária</option><option>Hospital</option><option>Centro de saúde</option><option>Ótica</option><option>Farmácia</option><option>Laboratório / exames</option><option>Fisioterapia</option><option>Outro</option></select></label>
+    <fieldset><legend>Especialidades</legend>
+      <div class="checks">{% for e in especialidades %}<label><input type="checkbox" name="Especialidades" value="{{ e.nome }}"> {{ e.icone }} {{ e.nome }}</label>{% endfor %}</div>
+    </fieldset>
+    <label>Morada *<input name="Morada" required></label>
+    <div class="duas"><label>Código postal<input name="Código postal" placeholder="0000-000"></label>
+    <label>Concelho *<input name="Concelho" required></label></div>
+    <label>Distrito *<select name="Distrito" required>{% for d in distritos %}<option>{{ d }}</option>{% endfor %}</select></label>
+    <div class="duas"><label>Telefone<input name="Telefone" type="tel"></label>
+    <label>Email de contacto *<input name="Email" type="email" required></label></div>
+    <label>Site<input name="Site" type="url" placeholder="https://"></label>
+    <fieldset><legend>Cartões de desconto que aceita</legend>
+      <div class="checks">{% for c in cartoes %}<label><input type="checkbox" name="Cartões" value="{{ c.nome }}"> {{ c.nome }}</label>{% endfor %}</div>
+      <label>Outros cartões ou redes<input name="Outros cartões"></label>
+    </fieldset>
+    <label class="check-linha"><input type="checkbox" required> Confirmo que represento este prestador e autorizo a publicação destes dados no Curas.me.</label>
+    <button class="btn" type="submit">Enviar registo</button>
+    <p class="aviso-mini">Ao enviar, abre-se o seu programa de email com os dados preenchidos para {{ email }}. Publicamos depois de confirmar a informação.</p>
+  </form>
+  <p>Quer aparecer em primeiro lugar na sua zona? Veja as opções de <a href="parcerias.html">destaque e parcerias</a>.</p>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>
+document.getElementById('f-prest').addEventListener('submit',function(e){
+  e.preventDefault(); const f=new FormData(this), linhas={};
+  for(const [k,v] of f.entries()){ if(!v) continue; (linhas[k]=linhas[k]||[]).push(v); }
+  const corpo=Object.entries(linhas).map(([k,v])=>k+': '+v.join(', ')).join('\n');
+  location.href='mailto:{{ email }}?subject='+encodeURIComponent('Registo de prestador: '+(f.get('Nome')||''))+'&body='+encodeURIComponent(corpo);
+});
+</script>
+{% endblock %}

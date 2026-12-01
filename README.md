@@ -14,3 +14,10 @@ A pasta `dist/` está no repositório: **depois de alterar dados ou templates, c
 
 ## Destaques pagos
 Pôr `"destaque": true` num cartão faz com que apareça primeiro, com selo "Destaque", em todas as listas.
+
+## Rede de prestadores
+- `data/redes.json`: redes de prestadores (CUF, Luz, Lusíadas, Trofa, Medicare, Future Healthcare, AdvanceCare, Multicare), com ligação para a pesquisa oficial.
+- `data/redes/*.tsv`: unidades de cada rede (nome, tipo, morada, concelho, distrito, telefone). Recolhidas das listas públicas dos grupos hospitalares.
+- Cada cartão em `cartoes.json` tem `"redes": [...]`. Um prestador fica ligado a todos os cartões das redes a que pertence.
+- `data/prestadores.json` (opcional): prestadores registados à mão (ex.: pelo formulário "Sou prestador"), com `"cartoes": [ids]` e `"destaque": true` para destaque pago.
+- Páginas geradas: `prestadores.html` (pesquisa por especialidade, distrito, concelho, tipo e cartão), `prestador/<id>.html` e `sou-prestador.html`.

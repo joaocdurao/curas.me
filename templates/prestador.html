@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}{{ p.nome }}: cartões de desconto aceites | Curas.me{% endblock %}
+{% block desc %}{{ p.nome }} ({{ p.concelho }}, {{ p.distrito }}). Veja que cartões de saúde com desconto dão acesso a este {{ p.tipo|lower }}.{% endblock %}
+{% block main %}
+<section class="hero hero-pq">
+  <div class="wrap">
+    <p class="migalhas"><a href="{{ base }}index.html">Início</a> › <a href="{{ base }}prestadores.html">Prestadores</a> › <a href="{{ base }}prestadores.html?d={{ p.distrito|urlencode }}">{{ p.distrito }}</a></p>
+    <h1>{{ p.nome }}</h1>
+    <p class="lead">{{ p.tipo }} · {{ p.concelho }}, {{ p.distrito }}</p>
+  </div>
+</section>
+<section class="wrap bloco ficha">
+  <div class="ficha-main">
+    <h2>Cartões de desconto aceites</h2>
+    {% if p.cartoes %}
+    <p>{{ p.cartoes|length }} cartões e planos dão acesso a este prestador, através da sua rede.</p>
+    <div class="grelha-cartoes">{% for c in p.cartoes %}{% include "_card.html" %}{% endfor %}</div>
+    {% else %}<p class="aviso-mini">Ainda não temos cartões associados a este prestador.</p>{% endif %}
+    {% if p.especialidades %}
+    <h2>Áreas</h2>
+    <ul class="tags tags-gr">{% for e in p.especialidades %}<li><a href="{{ base }}especialidade/{{ e }}.html">{{ esp_by_id[e].icone }} {{ esp_by_id[e].nome }}</a></li>{% endfor %}</ul>
+    <p class="aviso-mini">Indicativo. Veja a lista completa de especialidades no site oficial.</p>
+    {% endif %}
+  </div>
+  <aside class="ficha-lado">
+    <p class="rotulo">Morada</p>
+    <p>{{ p.morada }}{% if p.cp %}<br>{{ p.cp }}{% endif %}</p>
+    {% if p.telefone %}<p class="rotulo">Telefone</p><p><a href="tel:{{ p.telefone|replace(' ','') }}">{{ p.telefone }}</a></p>{% endif %}
+    {% if p.lat %}<a class="btn-sec btn-bloco" href="https://www.google.com/maps/search/?api=1&query={{ p.lat }},{{ p.lon }}" target="_blank" rel="noopener nofollow">Ver no mapa ↗</a>
+    {% else %}<a class="btn-sec btn-bloco" href="https://www.google.com/maps/search/?api=1&query={{ (p.nome ~ ' ' ~ p.concelho)|urlencode }}" target="_blank" rel="noopener nofollow">Ver no mapa ↗</a>{% endif %}
+    {% if p.url %}<a class="btn btn-bloco" href="{{ p.url }}" target="_blank" rel="noopener nofollow">Site oficial ↗</a>{% endif %}
+  </aside>
+</section>
+<section class="wrap bloco">
+  <p class="nota">Informação pública do prestador e da rede. O Curas.me não tem relação com esta entidade. Confirme sempre se o seu cartão é aceite antes de marcar. Encontrou um erro? <a href="{{ base }}contacto.html">Avise-nos</a>.</p>
+</section>
+{% endblock %}

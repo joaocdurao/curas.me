@@ -13,6 +13,7 @@
   <div class="grelha-cartoes">
     {% for c in esp.cartoes %}{% include "_card.html" %}{% endfor %}
   </div>
+  {% if esp.n_prestadores %}<p><a class="btn" href="{{ base }}prestadores.html?esp={{ esp.id }}">Ver {{ esp.n_prestadores }} prestadores de {{ esp.nome|lower }} perto de si</a></p>{% endif %}
   <p class="nota">Os descontos e preços variam por prestador e por região. Confirme sempre junto da entidade antes de aderir.</p>
   <h2>Outras especialidades</h2>
   <div class="tags-links">{% for e in especialidades if e.cartoes and e.id != esp.id %}<a href="{{ e.id }}.html">{{ e.icone }} {{ e.nome }}</a>{% endfor %}</div>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prestadores de saúde com cartão de desconto | Curas.me</title>
+<meta name="description" content="Encontre hospitais e clínicas perto de si e veja que cartões de saúde aceitam. Pesquise por especialidade, distrito e concelho.">
+<link rel="canonical" href="https://curas.me/prestadores.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>➕</text></svg>">
+<link rel="stylesheet" href="static/style.css">
+<meta property="og:title" content="Prestadores de saúde com cartão de desconto | Curas.me">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+</head>
+<body>
+<header class="topo">
+  <div class="wrap topo-in">
+    <a class="logo" href="index.html"><span class="logo-cruz">+</span>curas<span class="logo-me">.me</span></a>
+    <nav>
+      <a href="index.html#especialidades">Especialidades</a>
+      <a href="index.html#cartoes">Cartões</a>
+      <a href="prestadores.html">Prestadores</a>
+      <a href="comparar.html">Comparar</a>
+      <a href="parcerias.html" class="nav-cta">Parcerias</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="hero hero-pq">
+  <div class="wrap">
+    <p class="migalhas"><a href="index.html">Início</a> › Prestadores</p>
+    <h1>Encontre um prestador perto de si</h1>
+    <p class="lead">Hospitais, clínicas e centros de saúde e os cartões de desconto que aceitam.</p>
+  </div>
+</section>
+<section class="wrap bloco">
+  <form class="filtros-prest" id="filtros" onsubmit="return false">
+    <label class="filtro">Nome ou local<input id="p-q" type="search" placeholder="Ex.: Braga, CUF, Lusíadas…"></label>
+    <label class="filtro">Especialidade
+      <select id="p-esp"><option value="">Todas</option><option value="medicina-geral">🩺 Medicina geral e familiar</option><option value="especialidades">👩‍⚕️ Consultas de especialidade</option><option value="dentista">🦷 Dentista e saúde oral</option><option value="exames">🔬 Exames e análises</option><option value="internamento">🏥 Internamento e parto</option></select></label>
+    <label class="filtro">Distrito
+      <select id="p-dist"><option value="">Todos</option><option>Aveiro</option><option>Açores</option><option>Beja</option><option>Braga</option><option>Castelo Branco</option><option>Coimbra</option><option>Faro</option><option>Leiria</option><option>Lisboa</option><option>Madeira</option><option>Porto</option><option>Santarém</option><option>Setúbal</option><option>Viana do Castelo</option><option>Vila Real</option><option>Viseu</option><option>Évora</option></select></label>
+    <label class="filtro">Concelho
+      <select id="p-conc"><option value="">Todos</option></select></label>
+    <label class="filtro">Tipo
+      <select id="p-tipo"><option value="">Todos</option><option>Centro de saúde</option><option>Clínica</option><option>Clínica dentária</option><option>Hospital</option></select></label>
+    <label class="filtro">Cartão
+      <select id="p-cartao"><option value="">Todos</option><option value="cartao-saude-ami">Cartão Saúde AMI</option><option value="lusiadas-plan">Lusíadas Plan</option><option value="luz-on-prime">Luz On Prime</option><option value="plano-cuf">Plano +CUF</option><option value="plano-cuf-global">Plano +CUF Global</option><option value="plano-de-saude-ctt">Plano de Saúde CTT</option><option value="plano-montepio-saude">Plano Montepio Saúde</option><option value="trofa-saude-plus">Trofa Saúde+ Plus</option><option value="trofa-saude-premium">Trofa Saúde+ Premium</option><option value="trofa-saude-universal">Trofa Saúde+ Universal</option></select></label>
+  </form>
+  <p id="p-total" class="p-total"></p>
+  <div id="p-lista" class="lista-prest"></div>
+  <div class="faixa faixa-sm">
+    <div>
+      <h2>Não encontra o que procura?</h2>
+      <p>Ainda estamos a juntar as redes dos cartões. Até lá, cada ficha de cartão tem a ligação para a pesquisa oficial da rede, com todos os prestadores.</p>
+    </div>
+    <a class="btn" href="sou-prestador.html">É prestador? Registe-se</a>
+  </div>
+  <p class="nota">Lista com base na informação pública de cada rede. Confirme sempre junto do prestador se o seu cartão é aceite antes de marcar.</p>
+</section>
+
+</main>
+<footer class="rodape">
+  <div class="wrap rodape-in">
+    <div>
+      <a class="logo" href="index.html"><span class="logo-cruz">+</span>curas<span class="logo-me">.me</span></a>
+      <p>Diretório independente de cartões e planos de desconto de saúde em Portugal. Não vendemos cartões nem prestamos cuidados de saúde.</p>
+    </div>
+    <div class="rodape-links">
+      <a href="sobre.html">Sobre</a>
+      <a href="prestadores.html">Prestadores</a>
+      <a href="sou-prestador.html">Sou prestador</a>
+      <a href="parcerias.html">Anuncie e parcerias</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="aviso-legal.html">Aviso legal</a>
+      <a href="privacidade.html">Privacidade</a>
+    </div>
+  </div>
+  <p class="wrap rodape-nota">Informação recolhida de fontes públicas e atualizada a 2026-12-01. Confirme sempre preços e condições junto de cada entidade. © 2026 Curas.me</p>
+</footer>
+
+<script>window.CARTOES_NOMES = ["cartao-saude-ami", "lusiadas-plan", "luz-on-prime", "plano-cuf", "plano-cuf-global", "plano-de-saude-ctt", "plano-montepio-saude", "trofa-saude-plus", "trofa-saude-premium", "trofa-saude-universal"]; window.CARTOES_LBL = ["Cart\u00e3o Sa\u00fade AMI", "Lus\u00edadas Plan", "Luz On Prime", "Plano +CUF", "Plano +CUF Global", "Plano de Sa\u00fade CTT", "Plano Montepio Sa\u00fade", "Trofa Sa\u00fade+ Plus", "Trofa Sa\u00fade+ Premium", "Trofa Sa\u00fade+ Universal"];</script>
+<script src="static/prestadores.js"></script>
+
+</body>
+</html>

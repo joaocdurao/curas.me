@@ -17,7 +17,20 @@
     <p>{{ c.servicos_texto }}</p>
     {% else %}<p class="aviso-mini">Estamos a recolher a informação sobre os serviços deste cartão.</p>{% endif %}
     <h2>Rede de prestadores</h2>
-    <p>{{ c.rede }}</p>
+    {% if c.redes_info %}
+    {% for r in c.redes_info %}
+    <div class="rede-bloco">
+      <h3>{{ r.nome }}</h3>
+      <p>{{ r.descricao }}{% if r.dimensao %} <strong>{{ r.dimensao|capitalize }}.</strong>{% endif %}</p>
+      <a class="btn-sec" href="{{ r.pesquisa_url }}" target="_blank" rel="noopener nofollow">Pesquisar na rede oficial ↗</a>
+    </div>
+    {% endfor %}
+    {% else %}<p>{{ c.rede }}</p>{% endif %}
+    {% if c.prestadores %}
+    <h3>{{ c.prestadores|length }} hospitais e clínicas já no Curas.me</h3>
+    <ul class="prest-mini">{% for p in c.prestadores[:12] %}<li><a href="{{ base }}prestador/{{ p.id }}.html">{{ p.nome }}</a> <small>{{ p.concelho }}</small></li>{% endfor %}</ul>
+    <a class="btn" href="{{ base }}prestadores.html?cartao={{ c.id }}">Ver todos e filtrar por zona</a>
+    {% endif %}
   </div>
   <aside class="ficha-lado">
     <p class="rotulo">Preço</p>
